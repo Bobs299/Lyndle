@@ -54,5 +54,10 @@ export const WORDS = [
   'bogey',
   'alina',
   'lizzo',
+  'darby',
+  'carly',
+  'cater',
+  'teddy',
+  'bizzo',
   '',
 ]
